@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /d/repos/pi-robot show --name-only)",
+      "Bash(git -C /d/repos/pi-robot ls-tree:*)",
+      "Bash(git -C /d/repos/pi-robot show HEAD:.gitattributes)"
+    ]
+  }
+}

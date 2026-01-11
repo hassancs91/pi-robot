@@ -1,0 +1,14 @@
+# Secret files (never commit!)
+.env
+
+# Temporary audio files
+*.wav
+*.mp3
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
